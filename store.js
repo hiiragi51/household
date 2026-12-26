@@ -1,6 +1,7 @@
 // ログインとデータの保存（Firebase）
-import * as fb from './firebase.js';
-import config from './firebase-config.js';
+// 古い控えがブラウザに残らないよう、ファイルを直したら index.html とここの ?v= の番号を上げる
+import * as fb from './firebase.js?v=2';
+import config from './firebase-config.js?v=2';
 
 export const LISTS=['fixed','methods','utilities','utilitySettings','cards','cardBills','categories','expenses','meta','income','budgets'];
 const TIMEOUT=15000;

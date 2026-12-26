@@ -269,7 +269,7 @@ footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line)}
 </main>
 <div id="bar" role="status" hidden><span id="bt"></span><button id="bu">元に戻す</button></div>
 <script type="module">
-import{configured,onUser,signIn,signOut,openStore,parseBackup,backupText}from'./store.js';
+import{configured,onUser,signIn,signOut,openStore,parseBackup,backupText}from'./store.js?v=2';
 const $=i=>document.getElementById(i), LAST=31;
 const KINDS=[['elec','電気代'],['gas','ガス代'],['water','水道代']];
 // 月ごとの金額。cells: 'elec-1' や 'カードid-1' → 円。空欄の月は記録なし、0円は0
